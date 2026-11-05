@@ -56,3 +56,8 @@ FROM dbo.stg_nyc311;
 SELECT COUNT(*) AS inconsistencias
 FROM dbo.stg_nyc311
 WHERE closed_date < created_date;
+
+SELECT agency, COUNT(DISTINCT agency_name) AS qtd_nomes
+FROM stg_nyc311
+GROUP BY agency
+ORDER BY qtd_nomes DESC;
