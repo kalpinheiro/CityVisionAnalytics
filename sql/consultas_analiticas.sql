@@ -41,3 +41,7 @@ SELECT MONTH(created_date) AS Mes, COUNT(unique_key) AS QTD
 FROM fact_service_request
 GROUP BY MONTH(created_date)
 ORDER BY MES ASC;
+
+
+
+
