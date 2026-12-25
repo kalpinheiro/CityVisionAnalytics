@@ -90,34 +90,23 @@ Atividades:
 ### 🗄 Análises em SQL
 
 Após realizar a conexão, o SQL serviu principalmente para a validação das informações da staging e construção de relações e tabelas, permitindo consultas analíticas completas e profissionais.
-Para exemplificação, abaixo estão algumas consultas essenciais:
-
-
-
-Entre as consultas desenvolvidas estão:
-- Contagem de jogos, plataformas e publishers.
-- Ranking dos jogos mais vendidos.
-- Vendas por gênero.
-- Vendas por plataforma.
-- Filtros por período.
-- Consultas utilizando agregações, CTEs, subconsultas e funções de janela.
-
-Essa etapa teve como objetivo praticar consultas SQL aplicadas a cenários reais de análise de dados.
+Para exemplificação, abaixo estão algumas consultas de negócio essenciais:
+![alt text](images/consulta1.png)
+![alt text](images/consulta2.png)
+![alt text](images/consulta3.png)
 
 ### 📊 Dashboard
 
-O dashboard foi desenvolvido no **Power BI** com o objetivo de apresentar os principais indicadores do mercado de videogames de forma visual e interativa.
+O dashboard foi desenvolvido no **Power BI** com o objetivo de apresentar os principais indicadores de forma visual e interativa.
 
 Os principais painéis incluem:
 
-- Total de jogos.
-- Total de publishers.
-- Total de plataformas.
-- Total de cópias vendidas.
-- Distribuição das vendas por região.
-- Vendas por gênero.
-- Vendas por plataforma.
-- Top 10 jogos mais vendidos.
-- Evolução das vendas ao longo dos anos.
+- Total de chamados;
+- Total de chamados encerrados;
+- Total de chamados não finalizados;
+- Tempo médio para resposta em dias;
+- Reclamações mais frequentes;
+- Total de chamados por agência
 
-Além disso, todos os gráficos são interativos, permitindo explorar diferentes perspectivas dos dados por meio da seleção dos visuais.
+![alt text](images/dashboard.png)
+
