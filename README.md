@@ -91,6 +91,7 @@ Atividades:
 
 Após realizar a conexão, o SQL serviu principalmente para a validação das informações da staging e construção de relações e tabelas, permitindo consultas analíticas completas e profissionais.
 Para exemplificação, abaixo estão algumas consultas de negócio essenciais:
+
 ![alt text](images/consulta1.png)
 ![alt text](images/consulta2.png)
 ![alt text](images/consulta3.png)
