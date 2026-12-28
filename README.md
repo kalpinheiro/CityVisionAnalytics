@@ -125,7 +125,7 @@ Com essa estruturação dos dados, foi possível obter algumas conclusões para 
 4. Como é a evolução mensal das quantidades de solicitações criadas?
      - Desde de Janeiro à Junho, o volume se manteve constante, com Janeiro apresentando 347298 chamados criados, o que demonstra **Estabilidade** com pequenas variações. Porém, 6 meses podem não são o suficiente para definir uma tendência sazonal.
 5. Quantas solicitações permanecem abertas?
-     - Aproximadamente 78 mil soliticações de 2 milhões. 
+     - Aproximadamente 78 mil solicitações de 2 milhões. 
 6. Onde a prefeitura deveria priorizar recursos?
      - Levando em consideração que Illegal Parking é a reclamação com maior volume, poderia ter como resolução: Fiscalização Inteligente com tecnologias ativas; Medidas Físicas, como desenhos urbanos ou barreiras para sinalização clara; melhor gestão de oferta e rotatividade, garantindo organização do espaço. 
 
