@@ -6,7 +6,7 @@
 
 Ele utiliza um conjunto de informações fornecidos pela **NYC 311**, onde cada linha do dataset representa uma solicitação de serviço de New York, como tratamento de lixos, buracos, barulhos, etc.
 
-Possui como objetivo principal o desenvolvimento profissional, porém o projeto busca demonstrar boas práticas de forma que se aproxime ao fluxo do mercado de trabalho.
+Possui como objetivo principal o desenvolvimento profissional pessoal, porém o projeto busca demonstrar boas práticas de forma que se aproxime ao fluxo do mercado de trabalho.
 
 Para uma contextualização mais precisa, foi decidido avaliar apenas o primeiro semestre de 2026 (Cerca de 2 milhões de linhas).
 
